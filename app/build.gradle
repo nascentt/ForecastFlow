@@ -5,7 +5,7 @@ plugins {
 
 android {
     namespace 'org.nascentt.forecastflow'
-    compileSdk 37
+    compileSdk 36
 
     defaultConfig {
         applicationId 'org.nascentt.forecastflow'
