@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/forecast_widget_compact_description"
+    android:configure="org.nascentt.forecastflow.WidgetConfigActivity"
+    android:initialLayout="@layout/widget_forecast_compact"
+    android:minWidth="110dp"
+    android:minHeight="56dp"
+    android:previewLayout="@layout/widget_forecast_compact"
+    android:resizeMode="none"
+    android:widgetCategory="home_screen"
+    android:widgetFeatures="reconfigurable" />

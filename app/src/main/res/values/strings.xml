@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="forecast_widget_description">Expanded forecast card for your saved location</string>
+    <string name="forecast_widget_compact_description">Compact 2×1 current weather for your saved location</string>
+</resources>

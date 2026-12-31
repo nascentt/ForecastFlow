@@ -1,0 +1,24 @@
+# Gradle and Android build outputs
+.gradle/
+**/build/
+.kotlin/
+local.properties
+.cxx/
+.externalNativeBuild/
+
+# IDE and machine-local files
+*.iml
+.idea/
+
+# Generated/test/release artifacts and local screenshots
+.work/
+captures/
+*.apk
+*.aab
+*.idsig
+
+# Signing material (never commit)
+*.jks
+*.keystore
+keystore.properties
+signing.properties
